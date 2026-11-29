@@ -12,18 +12,18 @@
     </clipPath>
   </defs>
   <g clip-path="url(#bar-clip)">
-    <rect x="25.00" y="50" width="269.79" height="8" fill="#e34c26"/>
-    <rect x="294.79" y="50" width="13.57" height="8" fill="#f1e05a"/>
-    <rect x="308.36" y="50" width="7.47" height="8" fill="#3572A5"/>
-    <rect x="315.83" y="50" width="3.86" height="8" fill="#00ADD8"/>
-    <rect x="319.69" y="50" width="3.35" height="8" fill="#89e051"/>
-    <rect x="323.04" y="50" width="2.00" height="8" fill="#663399"/>
-    <rect x="325.04" y="50" width="2.00" height="8" fill="#012456"/>
-    <rect x="327.04" y="50" width="2.00" height="8" fill="#384d54"/>
+    <rect x="25.00" y="50" width="269.83" height="8" fill="#e34c26"/>
+    <rect x="294.83" y="50" width="13.55" height="8" fill="#f1e05a"/>
+    <rect x="308.38" y="50" width="7.46" height="8" fill="#3572A5"/>
+    <rect x="315.84" y="50" width="3.85" height="8" fill="#00ADD8"/>
+    <rect x="319.69" y="50" width="3.34" height="8" fill="#89e051"/>
+    <rect x="323.03" y="50" width="2.00" height="8" fill="#663399"/>
+    <rect x="325.03" y="50" width="2.00" height="8" fill="#012456"/>
+    <rect x="327.03" y="50" width="2.00" height="8" fill="#384d54"/>
   </g>
   <g transform="translate(25, 82)">
     <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
-    <text x="16" y="0" class="lang">HTML <tspan class="pct">89.93%</tspan></text>
+    <text x="16" y="0" class="lang">HTML <tspan class="pct">89.94%</tspan></text>
   </g>
   <g transform="translate(175, 82)">
     <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
@@ -35,11 +35,11 @@
   </g>
   <g transform="translate(175, 107)">
     <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
-    <text x="16" y="0" class="lang">Go <tspan class="pct">1.29%</tspan></text>
+    <text x="16" y="0" class="lang">Go <tspan class="pct">1.28%</tspan></text>
   </g>
   <g transform="translate(25, 132)">
     <circle cx="5" cy="-4" r="5" fill="#89e051"/>
-    <text x="16" y="0" class="lang">Shell <tspan class="pct">1.12%</tspan></text>
+    <text x="16" y="0" class="lang">Shell <tspan class="pct">1.11%</tspan></text>
   </g>
   <g transform="translate(175, 132)">
     <circle cx="5" cy="-4" r="5" fill="#663399"/>
