@@ -12,26 +12,26 @@
     </clipPath>
   </defs>
   <g clip-path="url(#bar-clip)">
-    <rect x="25.00" y="50" width="272.67" height="8" fill="#e34c26"/>
-    <rect x="297.67" y="50" width="12.27" height="8" fill="#f1e05a"/>
-    <rect x="309.94" y="50" width="6.83" height="8" fill="#3572A5"/>
-    <rect x="316.77" y="50" width="3.46" height="8" fill="#00ADD8"/>
-    <rect x="320.23" y="50" width="3.00" height="8" fill="#89e051"/>
-    <rect x="323.23" y="50" width="2.00" height="8" fill="#663399"/>
-    <rect x="325.23" y="50" width="2.00" height="8" fill="#012456"/>
-    <rect x="327.23" y="50" width="2.00" height="8" fill="#384d54"/>
+    <rect x="25.00" y="50" width="272.72" height="8" fill="#e34c26"/>
+    <rect x="297.72" y="50" width="12.24" height="8" fill="#f1e05a"/>
+    <rect x="309.96" y="50" width="6.82" height="8" fill="#3572A5"/>
+    <rect x="316.78" y="50" width="3.46" height="8" fill="#00ADD8"/>
+    <rect x="320.24" y="50" width="3.00" height="8" fill="#89e051"/>
+    <rect x="323.24" y="50" width="2.00" height="8" fill="#663399"/>
+    <rect x="325.24" y="50" width="2.00" height="8" fill="#012456"/>
+    <rect x="327.24" y="50" width="2.00" height="8" fill="#384d54"/>
   </g>
   <g transform="translate(25, 82)">
     <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
-    <text x="16" y="0" class="lang">HTML <tspan class="pct">90.89%</tspan></text>
+    <text x="16" y="0" class="lang">HTML <tspan class="pct">90.91%</tspan></text>
   </g>
   <g transform="translate(175, 82)">
     <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
-    <text x="16" y="0" class="lang">JavaScript <tspan class="pct">4.09%</tspan></text>
+    <text x="16" y="0" class="lang">JavaScript <tspan class="pct">4.08%</tspan></text>
   </g>
   <g transform="translate(25, 107)">
     <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
-    <text x="16" y="0" class="lang">Python <tspan class="pct">2.28%</tspan></text>
+    <text x="16" y="0" class="lang">Python <tspan class="pct">2.27%</tspan></text>
   </g>
   <g transform="translate(175, 107)">
     <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
