@@ -209,7 +209,7 @@ OSINT false-positive elimination (`Freelance.habr`, `Rlocman`, `Starsonice`/`Ter
 <div align="center">
 
 <a href="https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3">
-  <img src="assets/stats/htb-profile.svg" alt="dev101x on Hack The Box — Master, level 68, grade 2 of 3 · December 2026" width="640" />
+  <img src="assets/stats/htb-profile.svg" alt="dev101x on Hack The Box — Master · Colombia" width="640" />
 </a>
 
 <p><sub>November 2026 highlights</sub></p>
