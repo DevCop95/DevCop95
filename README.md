@@ -60,18 +60,13 @@ dev101x@kali:~$ cat focus.txt
 
 > 🏆 **Microsoft Security Response Center (MSRC) Recognition:** Listed in [**MSRC Special Mentions (2027 · Jul '26 – Jun '27)**](https://msrc.microsoft.com/special-mention) under the **Microsoft Researcher Recognition Program** (*Yared Henriquez*).
 
-<details>
-<summary>LOLBAS · Official contribution card</summary>
+### [**LOLBAS Project · LOLBAS**](https://github.com/LOLBAS-Project/LOLBAS)
 
 <div align="center">
   <a href="https://github.com/LOLBAS-Project/LOLBAS/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged">
-    <img src="./assets/img/lolbas_devcop95_banner.jpg" alt="LOLBAS Contribution Banner" width="100%" />
+    <img src="./assets/stats/lolbas-contributions.svg" alt="DevCop95 · LOLBAS Project — 3 merged pull requests (#525, #532, #539)" width="640" />
   </a>
 </div>
-
-</details>
-
-### [**LOLBAS Project · LOLBAS**](https://github.com/LOLBAS-Project/LOLBAS)
 
 `Fsutil.exe` (`file createnew` Defender disk exhaustion) & `Ssh.exe` (`KnownHostsCommand` pre-auth / `PermitLocalCommand` post-auth execution)
 
