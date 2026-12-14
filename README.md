@@ -209,16 +209,14 @@ OSINT false-positive elimination (`Freelance.habr`, `Rlocman`, `Starsonice`/`Ter
 <div align="center">
 
 <a href="https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3">
-  <img src="assets/img/htb_stats.png" alt="dev101x on HackTheBox — Pro Hacker, Top 2 Colombia" width="640" />
+  <img src="assets/stats/htb-profile.svg" alt="dev101x on Hack The Box — Master, level 68, grade 2 of 3 · December 2026" width="640" />
 </a>
 
-<br>
+<p><sub>November 2026 highlights</sub></p>
 
 [![HTB Rank](https://img.shields.io/badge/Rank-Pro_Hacker-b9271b?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0d1117)](https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3)
 [![HTB Country Ranking](https://img.shields.io/badge/Colombia-Top_2-b9271b?style=for-the-badge&labelColor=0d1117)](https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3)
 [![HTB Profile](https://img.shields.io/badge/View_live_profile-dev101x-b9271b?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0d1117)](https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3)
-
-<sub>Snapshot from November 2026 · click the card for live stats</sub>
 
 </div>
 
