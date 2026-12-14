@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="70" viewBox="0 0 840 70" role="img" aria-label="Chapter 03 — Zero Cursed Energy">
+  <defs>
+    <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#100d0d"/>
+    </pattern>
+  </defs>
+  <rect width="840" height="70" fill="#0b0d10"/>
+  <path fill="#c52419" d="M0 0H123L97 11L105 10L83 25L100 18L64 53L72 50L44 70H0Z"/>
+  <path fill="url(#dots)" d="M0 0H116L30 70H0Z"/>
+  <path fill="#eb3822" d="M56 70L122 2L90 43L94 41ZM112 23L146 0H151Z"/>
+  <g fill="#dd271a">
+    <circle cx="85" cy="56" r="3"/><circle cx="93" cy="61" r="1.3"/><circle cx="103" cy="51" r="1.8"/>
+    <circle cx="118" cy="33" r="2"/><circle cx="95" cy="39" r="1.5"/>
+  </g>
+  <text x="15" y="48" font-family="Consolas,monospace" font-size="39" font-weight="bold" fill="#fff1dc">03</text>
+  <text x="134" y="44" font-family="Consolas,monospace" font-size="25" font-weight="bold" letter-spacing="1.2" fill="#f4e2cd">ZERO CURSED ENERGY</text>
+  <path stroke="#62564d" stroke-width="2" d="M487 35H786"/>
+  <path stroke="#ed3720" stroke-width="2.5" fill="none" d="M501 35H546C566 35 566 15 586 15H659C679 15 679 35 699 35H755"/>
+  <g stroke-width="2.5" fill="#0b0d10" stroke="#ec3926">
+    <circle cx="528" cy="35" r="5"/><circle cx="613" cy="15" r="5"/><circle cx="650" cy="15" r="5"/>
+    <circle cx="630" cy="35" r="5" stroke="#d8c4ae"/><circle cx="737" cy="35" r="5"/>
+  </g>
+  <circle cx="807" cy="35" r="48" fill="#d62417"/>
+  <circle cx="807" cy="35" r="48" fill="url(#dots)"/>
+  <path fill="#0b0d10" d="M838 0H840V70H787L805 43L775 65Z"/>
+  <path fill="#f4dcc3" d="M790 29L834 36L798 34L797 47L795 33L781 31L795 31L794 21Z"/>
+</svg>
