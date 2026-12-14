@@ -1,56 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="350" height="195" viewBox="0 0 350 195" fill="none" role="img" aria-label="Most Used Languages">
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="195" viewBox="0 0 350 195" fill="none" role="img" aria-label="Languages by bytes in public repositories, excluding forks, HTML and CSS">
   <style>
-    .header { font: 600 18px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #dc2626; }
-    .lang { font: 600 12px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #c9d1d9; }
-    .pct { font: 400 11.5px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #8b949e; }
+    .header { font: 600 18px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #ff634f; }
+    .lang { font: 600 12px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #f6e8d7; }
+    .pct { font: 400 12px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #b6bdc7; }
   </style>
   <rect width="349" height="194" x="0.5" y="0.5" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
-  <text x="25" y="34" class="header">Most Used Languages</text>
+  <text x="25" y="34" class="header">Languages by bytes</text>
   <defs>
     <clipPath id="bar-clip">
       <rect x="25" y="50" width="300" height="8" rx="4"/>
     </clipPath>
   </defs>
   <g clip-path="url(#bar-clip)">
-    <rect x="25.00" y="50" width="272.72" height="8" fill="#e34c26"/>
-    <rect x="297.72" y="50" width="12.24" height="8" fill="#f1e05a"/>
-    <rect x="309.96" y="50" width="6.82" height="8" fill="#3572A5"/>
-    <rect x="316.78" y="50" width="3.46" height="8" fill="#00ADD8"/>
-    <rect x="320.24" y="50" width="3.00" height="8" fill="#89e051"/>
-    <rect x="323.24" y="50" width="2.00" height="8" fill="#663399"/>
-    <rect x="325.24" y="50" width="2.00" height="8" fill="#012456"/>
-    <rect x="327.24" y="50" width="2.00" height="8" fill="#384d54"/>
+    <rect x="25.00" y="50" width="142.26" height="8" fill="#ef4931"/>
+    <rect x="167.26" y="50" width="78.65" height="8" fill="#f6e1c8"/>
+    <rect x="245.91" y="50" width="39.88" height="8" fill="#b52a3c"/>
+    <rect x="285.78" y="50" width="34.57" height="8" fill="#e7a16f"/>
+    <rect x="320.36" y="50" width="3.23" height="8" fill="#ab96a4"/>
+    <rect x="323.59" y="50" width="1.41" height="8" fill="#8795a6"/>
   </g>
-  <g transform="translate(25, 82)">
-    <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
-    <text x="16" y="0" class="lang">HTML <tspan class="pct">90.91%</tspan></text>
+  <g transform="translate(25, 86)">
+    <circle cx="5" cy="-4" r="5" fill="#ef4931"/>
+    <text x="16" y="0" class="lang">JavaScript</text>
+    <text x="143" y="0" text-anchor="end" class="pct">47.42%</text>
   </g>
-  <g transform="translate(175, 82)">
-    <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
-    <text x="16" y="0" class="lang">JavaScript <tspan class="pct">4.08%</tspan></text>
+  <g transform="translate(182, 86)">
+    <circle cx="5" cy="-4" r="5" fill="#f6e1c8"/>
+    <text x="16" y="0" class="lang">Python</text>
+    <text x="143" y="0" text-anchor="end" class="pct">26.22%</text>
   </g>
-  <g transform="translate(25, 107)">
-    <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
-    <text x="16" y="0" class="lang">Python <tspan class="pct">2.27%</tspan></text>
+  <g transform="translate(25, 112)">
+    <circle cx="5" cy="-4" r="5" fill="#b52a3c"/>
+    <text x="16" y="0" class="lang">Go</text>
+    <text x="143" y="0" text-anchor="end" class="pct">13.29%</text>
   </g>
-  <g transform="translate(175, 107)">
-    <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
-    <text x="16" y="0" class="lang">Go <tspan class="pct">1.15%</tspan></text>
+  <g transform="translate(182, 112)">
+    <circle cx="5" cy="-4" r="5" fill="#e7a16f"/>
+    <text x="16" y="0" class="lang">Shell</text>
+    <text x="143" y="0" text-anchor="end" class="pct">11.52%</text>
   </g>
-  <g transform="translate(25, 132)">
-    <circle cx="5" cy="-4" r="5" fill="#89e051"/>
-    <text x="16" y="0" class="lang">Shell <tspan class="pct">1.00%</tspan></text>
+  <g transform="translate(25, 138)">
+    <circle cx="5" cy="-4" r="5" fill="#ab96a4"/>
+    <text x="16" y="0" class="lang">PowerShell</text>
+    <text x="143" y="0" text-anchor="end" class="pct">1.08%</text>
   </g>
-  <g transform="translate(175, 132)">
-    <circle cx="5" cy="-4" r="5" fill="#663399"/>
-    <text x="16" y="0" class="lang">CSS <tspan class="pct">0.47%</tspan></text>
+  <g transform="translate(182, 138)">
+    <circle cx="5" cy="-4" r="5" fill="#8795a6"/>
+    <text x="16" y="0" class="lang">Other</text>
+    <text x="143" y="0" text-anchor="end" class="pct">0.47%</text>
   </g>
-  <g transform="translate(25, 157)">
-    <circle cx="5" cy="-4" r="5" fill="#012456"/>
-    <text x="16" y="0" class="lang">PowerShell <tspan class="pct">0.09%</tspan></text>
-  </g>
-  <g transform="translate(175, 157)">
-    <circle cx="5" cy="-4" r="5" fill="#384d54"/>
-    <text x="16" y="0" class="lang">Dockerfile <tspan class="pct">0.02%</tspan></text>
-  </g>
+  <path d="M25 154H325" stroke="#30363d"/>
+  <text x="25" y="177" class="pct">Public repos · Excludes forks, HTML &amp; CSS</text>
 </svg>

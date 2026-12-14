@@ -119,18 +119,7 @@ OSINT false-positive elimination (`Freelance.habr`, `Rlocman`, `Starsonice`/`Ter
 <div align="center">
 
 [![bugbounty-lab101](./assets/stats/pin-bugbounty-lab101.svg)](https://github.com/DevCop95/bugbounty-lab101)
-<br>
-[![bugbounty-lab101 Stars](https://img.shields.io/github/stars/DevCop95/bugbounty-lab101?style=for-the-badge&logo=github&label=Stars&labelColor=0d1117&color=ef4444&v=1797163200)](https://github.com/DevCop95/bugbounty-lab101/stargazers)
-[![bugbounty-lab101 Forks](https://img.shields.io/github/forks/DevCop95/bugbounty-lab101?style=for-the-badge&logo=github&label=Forks&labelColor=0d1117&color=494649&v=1797163200)](https://github.com/DevCop95/bugbounty-lab101/network/members)
-
-<br>
-
 [![shodan_reconsx](./assets/stats/pin-shodan_reconsx.svg)](https://github.com/DevCop95/shodan_reconsx)
-<br>
-[![shodan_reconsx Stars](https://img.shields.io/github/stars/DevCop95/shodan_reconsx?style=for-the-badge&logo=github&label=Stars&labelColor=0d1117&color=ef4444&v=1797163200)](https://github.com/DevCop95/shodan_reconsx/stargazers)
-[![shodan_reconsx Forks](https://img.shields.io/github/forks/DevCop95/shodan_reconsx?style=for-the-badge&logo=github&label=Forks&labelColor=0d1117&color=494649&v=1797163200)](https://github.com/DevCop95/shodan_reconsx/network/members)
-
-<sub>Repository cards are scheduled to refresh every six hours. Star and fork badges update independently.</sub>
 
 </div>
 
@@ -195,21 +184,21 @@ OSINT false-positive elimination (`Freelance.habr`, `Rlocman`, `Starsonice`/`Ter
 
 <img src="./assets/stats/github-stats.svg" alt="DevCop95's GitHub stats" />
 &nbsp;
-<img src="./assets/stats/top-langs.svg" alt="DevCop95's most used languages" />
+<img src="./assets/stats/top-langs.svg" alt="Languages by bytes in public repositories, excluding forks, HTML and CSS" />
 
 </div>
 
-## HackTheBox
+## Hack The Box
 
 <div align="center">
 
 <a href="https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3">
-  <img src="assets/stats/htb-profile.svg" alt="dev101x on Hack The Box — Master · Colombia" width="640" />
+  <img src="assets/stats/htb-profile.svg" alt="dev101x · Hack The Box XP rank — Master · Colombia" width="640" />
 </a>
 
-<p><sub>November 2026 highlights</sub></p>
+<p><sub>HTB Labs · November 2026</sub></p>
 
-[![HTB Rank](https://img.shields.io/badge/Rank-Pro_Hacker-b9271b?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0d1117)](https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3)
+[![HTB Labs rank — Pro Hacker](https://img.shields.io/badge/Labs_Rank-Pro_Hacker-b9271b?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0d1117)](https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3)
 [![HTB Country Ranking](https://img.shields.io/badge/Colombia-Top_2-b9271b?style=for-the-badge&labelColor=0d1117)](https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3)
 [![HTB Profile](https://img.shields.io/badge/View_live_profile-dev101x-b9271b?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0d1117)](https://profile.hackthebox.com/profile/019f8d0f-a8d2-73bb-8f12-d863b7261aa3)
 
@@ -233,8 +222,6 @@ That’s what I love about detection engineering. What else would you look for?
 
 <div align="center">
 
-<i>"Security is not a product, but a process. Code is poetry. Ship it."</i>
-
-<sub>⭐️ From <a href="https://github.com/DevCop95">DevCop95</a> · Detection Engineering &amp; Applied AI Security · Cartagena, Colombia 🇨🇴</sub>
+<sub><a href="https://github.com/DevCop95">DevCop95</a> · Detection Engineering &amp; Applied AI Security · Cartagena, Colombia 🇨🇴</sub>
 
 </div>

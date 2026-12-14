@@ -2,8 +2,7 @@ name: Refresh repo stats badges
 
 on:
   schedule:
-    # Every 6 hours. shields.io already refreshes on its own ~every 30 min;
-    # this run just forces GitHub's Camo CDN to drop its cached copy.
+    # Refresh the local SVGs and the profile view counter every six hours.
     - cron: "0 */6 * * *"
   workflow_dispatch:
   push:

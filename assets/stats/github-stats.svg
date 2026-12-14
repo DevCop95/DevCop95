@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="195" viewBox="0 0 450 195" fill="none" role="img" aria-label="DevCop95's GitHub Stats">
   <style>
-    .header { font: 600 18px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #dc2626; }
+    .header { font: 600 18px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #ff634f; }
     .label { font: 600 13.5px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #c9d1d9; }
     .val { font: 700 13.5px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #c9d1d9; }
   </style>

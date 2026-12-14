@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="274" viewBox="0 0 920 274" role="img" aria-labelledby="title desc">
   <title id="title">dev101x · Hack The Box</title>
-  <desc id="desc">Colombia · Hack The Box rank: Master</desc>
+  <desc id="desc">Colombia · Hack The Box XP rank — Master</desc>
   <defs>
     <clipPath id="portrait"><circle cx="135" cy="137" r="96"/></clipPath>
     <pattern id="halftone" width="5" height="5" patternUnits="userSpaceOnUse">
@@ -20,10 +20,11 @@
     <text x="276" y="154" font-size="64" font-weight="700">dev101x</text>
     <text x="278" y="206" font-size="30" fill="#c8cdd4">Colombia</text>
     <path stroke="#363d45" stroke-width="2" d="M595 46V228"/>
-    <text x="757" y="237" text-anchor="middle" font-size="44" font-weight="700">Master</text>
+    <text x="757" y="195" text-anchor="middle" font-family="Consolas,monospace" font-weight="bold" font-size="22" letter-spacing="3" fill="#ff634f">XP RANK</text>
+    <text x="757" y="242" text-anchor="middle" font-size="44" font-weight="700">Master</text>
   </g>
   <!-- Hack The Box · https://htb-experience-prod-public-storage.s3.amazonaws.com/assets/ranks/svg/rank_master.svg -->
-  <g transform="translate(657 6)" fill="none" aria-hidden="true">
+  <g transform="translate(668 2) scale(.89)" fill="none" aria-hidden="true">
     <path fill-rule="evenodd" clip-rule="evenodd" d="M171.167 115.517L125.896 163.135L143.576 160.084L171.167 115.517Z" fill="#FE3E5D"/>
     <path fill-rule="evenodd" clip-rule="evenodd" d="M100 66.7506C104.817 66.6301 109.604 67.5376 114.042 69.4128C118.48 71.2879 122.468 74.0876 125.739 77.6252L152.86 50.1649L128.347 56.2411L123.888 53.1378L123.314 22.5742L105.372 47.87H94.628L76.6601 22.5742L76.1125 53.1378L71.6271 56.2411L47.1396 50.1649L74.2609 77.6252C77.532 74.0876 81.5197 71.2879 85.958 69.4128C90.3963 67.5376 95.1834 66.6301 100 66.7506Z" fill="url(#paint0_linear_22961_44421)"/>
     <path fill-rule="evenodd" clip-rule="evenodd" d="M100 40.4897H101.408L108.763 29.3805L100 23.9041L91.2119 29.3805L98.566 40.4897H100Z" fill="url(#paint1_linear_22961_44421)"/>

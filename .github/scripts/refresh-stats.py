@@ -3,7 +3,7 @@
 Why self-hosted SVGs instead of github-readme-stats Vercel mirrors:
 Public `.vercel.app` mirrors share a small pool of PATs and Vercel Hobby bandwidth,
 causing them to hit rate limits or go offline every ~10 days. By rendering the
-4 cards (`pin-bugbounty-lab101.svg`, `pin-BDB-Guardian.svg`, `github-stats.svg`,
+4 cards (`pin-bugbounty-lab101.svg`, `pin-shodan_reconsx.svg`, `github-stats.svg`,
 `top-langs.svg`) directly from the GitHub API inside GitHub Actions and storing
 them in `assets/stats/`, the profile README never depends on third-party mirrors
 and never displays broken images even if an API call transiently fails.
@@ -13,7 +13,6 @@ from __future__ import annotations
 
 import html
 import json
-import math
 import os
 import re
 import sys
@@ -33,12 +32,7 @@ PINNED_REPOS = ["bugbounty-lab101", "shodan_reconsx"]
 # same 6h window do not create pointless README commits.
 REFRESH_INTERVAL_S = 6 * 60 * 60
 
-DYNAMIC_HOST_RE = re.compile(
-    r"https://(?:"
-    r"img\.shields\.io/github/"
-    r"|komarev\.com/ghpvc/"
-    r")[^\s\"'\)>]+"
-)
+DYNAMIC_HOST_RE = re.compile(r"https://komarev\.com/ghpvc/[^\s\"'\)>]+")
 
 LANG_COLORS = {
     "Python": "#3572A5",
@@ -109,7 +103,7 @@ def fetch_github_data(username: str) -> dict:
             stargazerCount
             forkCount
             primaryLanguage { name color }
-            languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+            languages(first: 100, orderBy: {field: SIZE, direction: DESC}) {
               edges {
                 size
                 node { name color }
@@ -285,7 +279,7 @@ def render_pin_card(repo: dict) -> str:
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="{height}" viewBox="0 0 400 {height}" fill="none" role="img" aria-label="{name}">
   <style>
-    .title {{ font: 600 15px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #dc2626; }}
+    .title {{ font: 600 15px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #ff634f; }}
     .desc {{ font: 400 12px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #c9d1d9; }}
     .meta {{ font: 400 12px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #c9d1d9; }}
   </style>
@@ -370,7 +364,7 @@ def render_github_stats_card(data: dict) -> str:
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="450" height="195" viewBox="0 0 450 195" fill="none" role="img" aria-label="DevCop95's GitHub Stats">
   <style>
-    .header {{ font: 600 18px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #dc2626; }}
+    .header {{ font: 600 18px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #ff634f; }}
     .label {{ font: 600 13.5px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #c9d1d9; }}
     .val {{ font: 700 13.5px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #c9d1d9; }}
   </style>
@@ -388,11 +382,22 @@ def render_github_stats_card(data: dict) -> str:
 """
 
 
-def render_top_langs_card(data: dict, count: int = 8) -> str:
-    """Render the Compact Most Used Languages card matching theme=tokyonight."""
-    langs = sorted(data["languages"].items(), key=lambda kv: kv[1], reverse=True)[:count]
-    total = sum(size for _, size in langs) or 1
-    colors = data["lang_colors"]
+def render_top_langs_card(data: dict) -> str | None:
+    """Apply the same display filter to the GraphQL and REST byte totals."""
+    langs = sorted(
+        ((name, size) for name, size in data["languages"].items()
+         if name not in {"HTML", "CSS"} and size > 0),
+        key=lambda item: (-item[1], item[0]),
+    )
+    total = sum(size for _, size in langs)
+    if not total:
+        return None  # Keep the last valid card if the API returned no usable data.
+
+    # The legend fits six entries. Account for every byte in the denominator.
+    colors = ("#ef4931", "#f6e1c8", "#b52a3c", "#e7a16f", "#ab96a4", "#8795a6")
+    if len(langs) > len(colors):
+        rest = len(colors) - 1
+        langs = langs[:rest] + [("Other", sum(size for _, size in langs[rest:]))]
 
     bar_width = 300
     bar_x = 25
@@ -400,11 +405,8 @@ def render_top_langs_card(data: dict, count: int = 8) -> str:
     curr_x = float(bar_x)
     segments = []
     for idx, (name, size) in enumerate(langs):
-        pct = size / total
-        w = max(2.0, round(pct * bar_width, 2))
-        if idx == len(langs) - 1:
-            w = max(2.0, round((bar_x + bar_width) - curr_x, 2))
-        color = colors.get(name, "#dc2626")
+        w = size / total * bar_width
+        color = colors[idx]
         segments.append(
             f'    <rect x="{curr_x:.2f}" y="{bar_y}" width="{w:.2f}" height="8" fill="{color}"/>'
         )
@@ -415,28 +417,29 @@ def render_top_langs_card(data: dict, count: int = 8) -> str:
         pct = (size / total) * 100
         col = idx % 2
         row = idx // 2
-        lx = 25 + col * 150
-        ly = 82 + row * 25
-        color = colors.get(name, "#dc2626")
+        lx = 25 + col * 157
+        ly = 86 + row * 26
+        color = colors[idx]
         safe_name = html.escape(name)
         legend.append(
             f"""  <g transform="translate({lx}, {ly})">
     <circle cx="5" cy="-4" r="5" fill="{color}"/>
-    <text x="16" y="0" class="lang">{safe_name} <tspan class="pct">{pct:.2f}%</tspan></text>
+    <text x="16" y="0" class="lang">{safe_name}</text>
+    <text x="143" y="0" text-anchor="end" class="pct">{pct:.2f}%</text>
   </g>"""
         )
 
     segments_block = "\n".join(segments)
     legend_block = "\n".join(legend)
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="350" height="195" viewBox="0 0 350 195" fill="none" role="img" aria-label="Most Used Languages">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="350" height="195" viewBox="0 0 350 195" fill="none" role="img" aria-label="Languages by bytes in public repositories, excluding forks, HTML and CSS">
   <style>
-    .header {{ font: 600 18px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #dc2626; }}
-    .lang {{ font: 600 12px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #c9d1d9; }}
-    .pct {{ font: 400 11.5px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #8b949e; }}
+    .header {{ font: 600 18px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #ff634f; }}
+    .lang {{ font: 600 12px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #f6e8d7; }}
+    .pct {{ font: 400 12px 'Segoe UI', Ubuntu, -apple-system, sans-serif; fill: #b6bdc7; }}
   </style>
   <rect width="349" height="194" x="0.5" y="0.5" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
-  <text x="25" y="34" class="header">Most Used Languages</text>
+  <text x="25" y="34" class="header">Languages by bytes</text>
   <defs>
     <clipPath id="bar-clip">
       <rect x="{bar_x}" y="{bar_y}" width="{bar_width}" height="8" rx="4"/>
@@ -446,6 +449,8 @@ def render_top_langs_card(data: dict, count: int = 8) -> str:
 {segments_block}
   </g>
 {legend_block}
+  <path d="M25 154H325" stroke="#30363d"/>
+  <text x="25" y="177" class="pct">Public repos · Excludes forks, HTML &amp; CSS</text>
 </svg>
 """
 
@@ -506,13 +511,14 @@ def main() -> int:
                 )
         if write_if_changed(STATS_DIR / "github-stats.svg", render_github_stats_card(gh_data)):
             svg_changed += 1
-        if write_if_changed(STATS_DIR / "top-langs.svg", render_top_langs_card(gh_data)):
+        language_card = render_top_langs_card(gh_data)
+        if language_card and write_if_changed(STATS_DIR / "top-langs.svg", language_card):
             svg_changed += 1
         print(f"SVG stat cards updated: {svg_changed} file(s) changed.")
     except Exception as exc:  # noqa: BLE001
         print(f"::warning::Failed to refresh SVG cards ({exc}); keeping existing SVGs on disk.")
 
-    # 2. Refresh shields.io / komarev cache-buster on README
+    # 2. Refresh the profile view counter in the README.
     timestamp = (int(time.time()) // REFRESH_INTERVAL_S) * REFRESH_INTERVAL_S
     updated, count = update_readme(original, timestamp)
 
