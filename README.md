@@ -114,7 +114,7 @@ OSINT false-positive elimination (`Freelance.habr`, `Rlocman`, `Starsonice`/`Ter
 
 ## Security & AI Engineering Arsenal
 
-<p><img src="./assets/img/toji/inventory.webp" width="100%" alt="Toji Fushiguro and the Inventory Curse at sunset" /></p>
+<p><img src="./assets/img/toji/arsenal.webp" width="100%" alt="Toji Fushiguro at sunset with a sword on his back, alongside the symbols of Microsoft Sentinel, Atomic Red Team and Sigma" /></p>
 
 <div align="center">
 
