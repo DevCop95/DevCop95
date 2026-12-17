@@ -12,32 +12,32 @@
     </clipPath>
   </defs>
   <g clip-path="url(#bar-clip)">
-    <rect x="25.00" y="50" width="147.31" height="8" fill="#ef4931"/>
-    <rect x="172.31" y="50" width="76.52" height="8" fill="#f6e1c8"/>
-    <rect x="248.83" y="50" width="38.41" height="8" fill="#b52a3c"/>
-    <rect x="287.23" y="50" width="33.29" height="8" fill="#e7a16f"/>
+    <rect x="25.00" y="50" width="147.14" height="8" fill="#ef4931"/>
+    <rect x="172.14" y="50" width="76.43" height="8" fill="#f6e1c8"/>
+    <rect x="248.57" y="50" width="38.36" height="8" fill="#b52a3c"/>
+    <rect x="286.93" y="50" width="33.60" height="8" fill="#e7a16f"/>
     <rect x="320.53" y="50" width="3.11" height="8" fill="#ab96a4"/>
     <rect x="323.64" y="50" width="1.36" height="8" fill="#8795a6"/>
   </g>
   <g transform="translate(25, 86)">
     <circle cx="5" cy="-4" r="5" fill="#ef4931"/>
     <text x="16" y="0" class="lang">JavaScript</text>
-    <text x="143" y="0" text-anchor="end" class="pct">49.10%</text>
+    <text x="143" y="0" text-anchor="end" class="pct">49.05%</text>
   </g>
   <g transform="translate(182, 86)">
     <circle cx="5" cy="-4" r="5" fill="#f6e1c8"/>
     <text x="16" y="0" class="lang">Python</text>
-    <text x="143" y="0" text-anchor="end" class="pct">25.51%</text>
+    <text x="143" y="0" text-anchor="end" class="pct">25.48%</text>
   </g>
   <g transform="translate(25, 112)">
     <circle cx="5" cy="-4" r="5" fill="#b52a3c"/>
     <text x="16" y="0" class="lang">Go</text>
-    <text x="143" y="0" text-anchor="end" class="pct">12.80%</text>
+    <text x="143" y="0" text-anchor="end" class="pct">12.79%</text>
   </g>
   <g transform="translate(182, 112)">
     <circle cx="5" cy="-4" r="5" fill="#e7a16f"/>
     <text x="16" y="0" class="lang">Shell</text>
-    <text x="143" y="0" text-anchor="end" class="pct">11.10%</text>
+    <text x="143" y="0" text-anchor="end" class="pct">11.20%</text>
   </g>
   <g transform="translate(25, 138)">
     <circle cx="5" cy="-4" r="5" fill="#ab96a4"/>
