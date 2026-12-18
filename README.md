@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&pause=1200&color=EF4444&center=true&vCenter=true&width=840&lines=Detection+Engineering+%26+Applied+AI+Security;LOLBAS+%C2%B7+Nuclei+%C2%B7+libzip+%C2%B7+Kraken+%C2%B7+Atomic+Red+Team+%C2%B7+Sentinel+%C2%B7+Maigret;Penetration+Tester+%40+Henkel+%C2%B7+M.Sc.+AI+(UB)" alt="Detection Engineering &amp; Applied AI Security · Penetration Tester at Henkel · M.Sc. AI (UB)"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1200&color=EF4444&center=true&vCenter=true&width=900&lines=Detection+Engineering+%26+Applied+AI+Security;Elastic+%C2%B7+LOLBAS+%C2%B7+Nuclei+%C2%B7+libzip+%C2%B7+Kraken+%C2%B7+Kev+%C2%B7+Sentinel+%C2%B7+Atomic+%C2%B7+Maigret;Penetration+Tester+%40+Henkel+%C2%B7+M.Sc.+AI+(UB)" alt="Detection Engineering &amp; Applied AI Security · Penetration Tester at Henkel · M.Sc. AI (UB)"/>
 
 </div>
 
@@ -28,8 +28,8 @@ dev101x@kali:~$ cat focus.txt
 ```
 
 - 🛡️ **Detection Engineering & Threat Emulation:** Full *Offense → Emulation → Detection* lifecycle across Windows LOLBins and RMM tooling (**LOLBAS**, **LOLRMM**, **Red Canary Atomic Red Team**, **SigmaHQ**, **Elastic Security**, **Microsoft Sentinel**) and endpoint kernel-handle correlation (**[`BDB-Guardian`](https://github.com/DevCop95/BDB-Guardian)**, cited by **CUHK ITSC**). Recognized in **Microsoft MSRC Special Mentions (2027 · Jul '26 – Jun '27)**.
-- 🤖 **Applied AI Security:** Multi-layer security review skills for coding agents (**[`cyhber-deploy`](https://github.com/DevCop95/cyhber-deploy)**, Grade A on SkillsDirectory), LLM guardrail robustness evaluation (**[`promt`](https://github.com/DevCop95/promt)**), and upstream AI red-teaming tooling (**`NVIDIA/garak`**).
-- 🎯 **Offensive Security, Systems & Automation:** Core Go matcher fixes merged upstream in **ProjectDiscovery Nuclei** (`#8378`, `#8379`), C integer-overflow/seek hardening merged in **`nih-at/libzip`** (`#678`), x64 AVX-512/Intel SDE fuzzing & AT&T printer fixes merged in **`AeneasVerif/kraken`** (`#372`, `#373`), authorized corporate penetration testing, **HackerOne** private programs, and scope-enforced recon/post-exploitation auditing (**[`bugbounty-lab101`](https://github.com/DevCop95/bugbounty-lab101)**, **[`pullgoscript`](https://github.com/DevCop95/pullgoscript)**, **[`shodan_reconsx`](https://github.com/DevCop95/shodan_reconsx)**).
+- 🤖 **Applied AI Security:** LLM serving DoS hardening merged upstream in **`jaredpalmer/kev`** (`#312`, ASGI `413` body-limit enforcement), multi-layer security review skills for coding agents (**[`cyhber-deploy`](https://github.com/DevCop95/cyhber-deploy)**, Grade A on SkillsDirectory), LLM guardrail robustness evaluation (**[`promt`](https://github.com/DevCop95/promt)**), and upstream AI red-teaming tooling (**`NVIDIA/garak`**).
+- 🎯 **Offensive Security, Systems & Automation:** Core Go matcher & auth-provider fixes merged upstream in **ProjectDiscovery Nuclei** (`#8378`, `#8379`, `#8880`), C integer-overflow/seek hardening merged in **`nih-at/libzip`** (`#678`), x64 AVX-512/Intel SDE fuzzing & AT&T printer fixes merged in **`AeneasVerif/kraken`** (`#372`, `#373`), authorized corporate penetration testing, **HackerOne** private programs, and scope-enforced recon/post-exploitation auditing (**[`bugbounty-lab101`](https://github.com/DevCop95/bugbounty-lab101)**, **[`pullgoscript`](https://github.com/DevCop95/pullgoscript)**, **[`shodan_reconsx`](https://github.com/DevCop95/shodan_reconsx)**).
 - 🤝 Open to **Detection Engineering**, **Threat Research**, and **Applied AI Security** collaborations — 📫 [yared.henriquezb@gmail.com](mailto:yared.henriquezb@gmail.com).
 
 > ⚠️ **Authorized use only.** Every offensive/security tool linked below is built for use in scoped engagements, CTFs, bug bounty programs and environments the operator owns or is authorized to test. None of it is intended for use against systems without explicit permission.
@@ -41,16 +41,18 @@ dev101x@kali:~$ cat focus.txt
 1. **[Abusing Windows OpenSSH (`KnownHostsCommand` & `PermitLocalCommand`) and Closing First-Match-Wins Detection Bypasses in KQL & Sigma](https://dev101x.online/research/windows-openssh-indirect-execution/)**  
    `LOLBAS #539/#532` (Merged) → `Azure/Azure-Sentinel #15693` (Merged) → `SigmaHQ #6585` · Covers pre-auth vs. post-auth `ssh.exe` vectors, `-F`/`.ssh/config` child-process lineage, pure-RE2 automaton closing OpenSSH first-match-wins evasion, and 21-case Azure Data Explorer validation (`12/12` TP, `0/9` FP).
 2. **[From Disk-Exhaustion DoS against Windows Defender (`fsutil.exe` / BigDiskBuster) to Multi-SIEM & Kernel-Handle Detection](https://dev101x.online/research/bigdiskbuster-fsutil-defense-evasion/)**  
-   `BDB-Guardian` (CUHK ITSC cited) → `LOLBAS #525` (Merged) → `Atomic Red Team #3439` (Merged, `T1685`) → `SigmaHQ #6310` (Approved) → `Elastic #6946` (Approved ×2) · Covers native NT vs. LOLBin disk exhaustion, fixing `0xC0000374` (`RM_PROCESS_INFO`) and pipe deadlocks in Win32 handle correlation, safe emulation, and multi-SIEM detection.
+   `BDB-Guardian` (CUHK ITSC cited) → `LOLBAS #525` (Merged) → `Atomic Red Team #3439` (Merged, `T1685`) → `Elastic #6946` (Merged) → `SigmaHQ #6310` (Approved) · Covers native NT vs. LOLBin disk exhaustion, fixing `0xC0000374` (`RM_PROCESS_INFO`) and pipe deadlocks in Win32 handle correlation, safe emulation, and multi-SIEM detection.
 
 ## Upstream Contributions & Recognition
 
 <div align="center">
 
 [![LOLBAS Contributor](https://img.shields.io/badge/LOLBAS-3_PRs_Merged-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/LOLBAS-Project/LOLBAS/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged)
-[![ProjectDiscovery Nuclei Contributor](https://img.shields.io/badge/ProjectDiscovery_Nuclei-2_PRs_Merged-b9271b?style=flat-square&labelColor=17171b&logo=go&logoColor=white)](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged)
+[![ProjectDiscovery Nuclei Contributor](https://img.shields.io/badge/ProjectDiscovery_Nuclei-3_PRs_Merged-b9271b?style=flat-square&labelColor=17171b&logo=go&logoColor=white)](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged)
+[![Elastic Security Contributor](https://img.shields.io/badge/Elastic_Security-PR_%236946_Merged-b9271b?style=flat-square&labelColor=17171b&logo=elastic&logoColor=white)](https://github.com/elastic/detection-rules/pull/6946)
 [![libzip Contributor](https://img.shields.io/badge/libzip-PR_%23678_Merged-b9271b?style=flat-square&labelColor=17171b&logo=c&logoColor=white)](https://github.com/nih-at/libzip/pull/678)
 [![AeneasVerif Kraken Contributor](https://img.shields.io/badge/AeneasVerif_Kraken-2_PRs_Merged-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/AeneasVerif/kraken/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged)
+[![Kev Contributor](https://img.shields.io/badge/Kev-PR_%23312_Merged-b9271b?style=flat-square&labelColor=17171b&logo=python&logoColor=white)](https://github.com/jaredpalmer/kev/pull/312)
 [![Atomic Red Team Contributor](https://img.shields.io/badge/Atomic_Red_Team-2_PRs_Merged-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/redcanaryco/atomic-red-team/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged)
 [![Microsoft Sentinel Contributor](https://img.shields.io/badge/Microsoft_Sentinel-PR_%2315693_Merged-b9271b?style=flat-square&labelColor=17171b&logo=microsoftazure&logoColor=white)](https://github.com/Azure/Azure-Sentinel/pull/15693)
 [![Microsoft MSRC Special Mention](https://img.shields.io/badge/Microsoft_MSRC-Special_Mention_2027-b9271b?style=flat-square&labelColor=17171b&logo=microsoft&logoColor=white)](https://msrc.microsoft.com/special-mention)
@@ -79,11 +81,17 @@ dev101x@kali:~$ cat focus.txt
 
 [![PR #15693 Merged](https://img.shields.io/badge/PR_%2315693-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/Azure/Azure-Sentinel/pull/15693) · [T1202](https://attack.mitre.org/techniques/T1202/) · [T1059](https://attack.mitre.org/techniques/T1059/)
 
+### [**Elastic · detection-rules**](https://github.com/elastic/detection-rules)
+
+Official Elastic Security EQL rule (`Suspicious File Creation with Fsutil`) detecting LOLBin `fsutil.exe file createnew` / `seteof` abuse for Windows Defender disk-exhaustion DoS, resilient to renamed binaries via `?process.pe.original_file_name`
+
+[![PR #6946 Merged](https://img.shields.io/badge/PR_%236946-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=elastic&logoColor=white)](https://github.com/elastic/detection-rules/pull/6946) · Elastic EQL · [T1685](https://attack.mitre.org/techniques/T1685/) · [T1562.001](https://attack.mitre.org/techniques/T1562/001/)
+
 ### [**ProjectDiscovery · nuclei**](https://github.com/projectdiscovery/nuclei)
 
-Core Go matcher engine fixes: preserve template markers/DSL expressions in `case-insensitive` word matchers (`#8378`) & fix `AND`/`OR` semantics on non-boolean results and marker errors in `MatchDSLWithOptions` (`#8379`)
+Core Go scanner & auth-provider fixes: scope multi-secret dynamic auth strategies to each secret's target domains (`#8880`), preserve template markers/DSL expressions in `case-insensitive` word matchers (`#8378`), and fix `AND`/`OR` semantics on non-boolean results and marker errors in `MatchDSLWithOptions` (`#8379`)
 
-[![2 PRs Merged](https://img.shields.io/badge/2_PRs-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged) · Go · Scanner Engine
+[![3 PRs Merged](https://img.shields.io/badge/3_PRs-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged) · Go · Scanner Engine & Auth Provider
 
 ### [**nih-at · libzip**](https://github.com/nih-at/libzip)
 
@@ -96,6 +104,12 @@ C integer-overflow/underflow hardening: enforce cap in `UNSIGNED_PLUS_SIGNED_FIT
 Formal x64 verification & differential testing: added AVX-512 & Intel SDE support to the differential fuzzer (`#373`) and fixed nested `ConstExpr` sum/difference parenthesization in the AT&T assembly printer (`#372`)
 
 [![2 PRs Merged](https://img.shields.io/badge/2_PRs-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/AeneasVerif/kraken/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged) · Lean 4 · x64 / Differential Fuzzing
+
+### [**jaredpalmer · kev**](https://github.com/jaredpalmer/kev)
+
+LLM inference server HTTP hardening: added ASGI body-limit middleware (`KEV_MAX_BODY_BYTES`, HTTP `413`) bounding request payloads before JSON parsing or tokenization across streaming/non-streaming paths, with behavioural regression tests (`#312`)
+
+[![PR #312 Merged](https://img.shields.io/badge/PR_%23312-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=python&logoColor=white)](https://github.com/jaredpalmer/kev/pull/312) · Python · ASGI / LLM Serving Security
 
 ### [**Red Canary · Atomic Red Team**](https://github.com/redcanaryco/atomic-red-team)
 
@@ -115,7 +129,7 @@ OSINT false-positive elimination (`Freelance.habr`, `Rlocman`, `Starsonice`/`Ter
 
 [![12 PRs Merged](https://img.shields.io/badge/12_PRs-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/soxoj/maigret/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged) · OSINT · Signal Integrity
 
-**Active Upstream Review Pipeline:** [`projectdiscovery/nuclei #8880`](https://github.com/projectdiscovery/nuclei/pull/8880) (`APPROVED` ×2) · [`jaredpalmer/kev #312`](https://github.com/jaredpalmer/kev/pull/312) · [`AOMediaCodec/libavif #3518`](https://github.com/AOMediaCodec/libavif/pull/3518) & [`#3520`](https://github.com/AOMediaCodec/libavif/pull/3520) (C memory safety, ASan/UBSan) · [`elastic/detection-rules #6946`](https://github.com/elastic/detection-rules/pull/6946) (`APPROVED` ×2, auto-merge enabled) · [`SigmaHQ/sigma #6310`](https://github.com/SigmaHQ/sigma/pull/6310) & [`#6323`](https://github.com/SigmaHQ/sigma/pull/6323) (`APPROVED`, awaiting 2nd review) + [`#6585`](https://github.com/SigmaHQ/sigma/pull/6585) · [`redcanaryco/atomic-red-team #3504`](https://github.com/redcanaryco/atomic-red-team/pull/3504) (`T1202`, `validate-atomics` 3/3) · [`brave/brave-core #42214`](https://github.com/brave/brave-core/pull/42214) · [`NVIDIA/garak #2357`](https://github.com/NVIDIA/garak/pull/2357) (`22/22` CI).
+**Active Upstream Review Pipeline:** [`AOMediaCodec/libavif #3518`](https://github.com/AOMediaCodec/libavif/pull/3518) & [`#3520`](https://github.com/AOMediaCodec/libavif/pull/3520) (C memory safety, ASan/UBSan) · [`SigmaHQ/sigma #6310`](https://github.com/SigmaHQ/sigma/pull/6310) & [`#6323`](https://github.com/SigmaHQ/sigma/pull/6323) (`APPROVED`, awaiting 2nd review) + [`#6585`](https://github.com/SigmaHQ/sigma/pull/6585) · [`redcanaryco/atomic-red-team #3504`](https://github.com/redcanaryco/atomic-red-team/pull/3504) (`T1202`, `validate-atomics` 3/3) · [`brave/brave-core #42214`](https://github.com/brave/brave-core/pull/42214) · [`NVIDIA/garak #2357`](https://github.com/NVIDIA/garak/pull/2357) (`22/22` CI).
 
 <img src="./assets/img/toji/curse.svg" width="100%" alt="02 — Inventory Curse" />
 
