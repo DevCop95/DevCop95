@@ -19,7 +19,7 @@ dev101x@kali:~$ whoami
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yared--dev-343033?style=flat-square&labelColor=17171b&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yared-dev)
 [![X](https://img.shields.io/badge/@Devcop101-343033?style=flat-square&labelColor=17171b&logo=x&logoColor=white)](https://x.com/Devcop101)
 [![Email](https://img.shields.io/badge/Email-yared.henriquezb-343033?style=flat-square&labelColor=17171b&logo=gmail&logoColor=white)](mailto:yared.henriquezb@gmail.com)
-[![Profile views](https://komarev.com/ghpvc/?username=DevCop95&style=flat-square&labelColor=17171b&color=ef4444&label=views&v=1797530400)](https://github.com/DevCop95)
+[![Profile views](https://komarev.com/ghpvc/?username=DevCop95&style=flat-square&labelColor=17171b&color=ef4444&label=views&v=1797552000)](https://github.com/DevCop95)
 
 </div>
 
