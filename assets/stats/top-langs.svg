@@ -12,37 +12,37 @@
     </clipPath>
   </defs>
   <g clip-path="url(#bar-clip)">
-    <rect x="25.00" y="50" width="147.45" height="8" fill="#ef4931"/>
-    <rect x="172.45" y="50" width="76.44" height="8" fill="#f6e1c8"/>
-    <rect x="248.89" y="50" width="38.20" height="8" fill="#b52a3c"/>
-    <rect x="287.09" y="50" width="33.46" height="8" fill="#e7a16f"/>
-    <rect x="320.55" y="50" width="3.10" height="8" fill="#ab96a4"/>
-    <rect x="323.65" y="50" width="1.35" height="8" fill="#8795a6"/>
+    <rect x="25.00" y="50" width="146.18" height="8" fill="#ef4931"/>
+    <rect x="171.18" y="50" width="77.73" height="8" fill="#f6e1c8"/>
+    <rect x="248.91" y="50" width="37.87" height="8" fill="#b52a3c"/>
+    <rect x="286.78" y="50" width="33.81" height="8" fill="#e7a16f"/>
+    <rect x="320.59" y="50" width="3.07" height="8" fill="#ab96a4"/>
+    <rect x="323.66" y="50" width="1.34" height="8" fill="#8795a6"/>
   </g>
   <g transform="translate(25, 86)">
     <circle cx="5" cy="-4" r="5" fill="#ef4931"/>
     <text x="16" y="0" class="lang">JavaScript</text>
-    <text x="143" y="0" text-anchor="end" class="pct">49.15%</text>
+    <text x="143" y="0" text-anchor="end" class="pct">48.73%</text>
   </g>
   <g transform="translate(182, 86)">
     <circle cx="5" cy="-4" r="5" fill="#f6e1c8"/>
     <text x="16" y="0" class="lang">Python</text>
-    <text x="143" y="0" text-anchor="end" class="pct">25.48%</text>
+    <text x="143" y="0" text-anchor="end" class="pct">25.91%</text>
   </g>
   <g transform="translate(25, 112)">
     <circle cx="5" cy="-4" r="5" fill="#b52a3c"/>
     <text x="16" y="0" class="lang">Go</text>
-    <text x="143" y="0" text-anchor="end" class="pct">12.73%</text>
+    <text x="143" y="0" text-anchor="end" class="pct">12.62%</text>
   </g>
   <g transform="translate(182, 112)">
     <circle cx="5" cy="-4" r="5" fill="#e7a16f"/>
     <text x="16" y="0" class="lang">Shell</text>
-    <text x="143" y="0" text-anchor="end" class="pct">11.15%</text>
+    <text x="143" y="0" text-anchor="end" class="pct">11.27%</text>
   </g>
   <g transform="translate(25, 138)">
     <circle cx="5" cy="-4" r="5" fill="#ab96a4"/>
     <text x="16" y="0" class="lang">PowerShell</text>
-    <text x="143" y="0" text-anchor="end" class="pct">1.03%</text>
+    <text x="143" y="0" text-anchor="end" class="pct">1.02%</text>
   </g>
   <g transform="translate(182, 138)">
     <circle cx="5" cy="-4" r="5" fill="#8795a6"/>
