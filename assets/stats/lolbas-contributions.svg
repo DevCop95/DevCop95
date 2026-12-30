@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="288" viewBox="0 0 920 288" role="img" aria-labelledby="title desc">
   <title id="title">LOLBAS · @DevCop95</title>
-  <desc id="desc">Three merged pull requests in the LOLBAS Project: #525, #532 and #539.</desc>
+  <desc id="desc">Four merged pull requests in the LOLBAS Project: #525, #532, #539 and #558.</desc>
   <defs>
     <clipPath id="frame"><rect x="1" y="1" width="918" height="286" rx="17"/></clipPath>
     <pattern id="halftone" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(22)">
@@ -35,20 +35,21 @@
         <path d="M4 6V24M4 6Q4 16 21 16"/>
         <circle cx="4" cy="4" r="4" fill="#0d1117"/><circle cx="4" cy="25" r="4" fill="#0d1117"/><circle cx="22" cy="16" r="4" fill="#0d1117"/>
       </g>
-      <text x="414" y="148" fill="#ff6751" font-weight="600" font-size="30">3 merged pull requests</text>
+      <text x="414" y="148" fill="#ff6751" font-weight="600" font-size="30">4 merged pull requests</text>
     </g>
     <g stroke="#eb4230" stroke-width="3" fill="none">
       <path d="M367 202H865" stroke="#67534a" stroke-width="2"/>
       <path d="M375 202Q386 202 396 191T418 180H814Q824 180 836 191T858 202"/>
       <g fill="#0d1117">
         <circle cx="375" cy="202" r="5" stroke="#ddc3ad"/><circle cx="858" cy="202" r="5" stroke="#ddc3ad"/>
-        <circle cx="447" cy="180" r="7"/><circle cx="616" cy="180" r="7"/><circle cx="785" cy="180" r="7"/>
+        <circle cx="447" cy="180" r="7"/><circle cx="560" cy="180" r="7"/><circle cx="672" cy="180" r="7"/><circle cx="785" cy="180" r="7"/>
       </g>
     </g>
     <g font-family="Consolas,monospace" font-size="30" font-weight="bold" fill="#f7e6d0" text-anchor="middle">
       <text x="447" y="248">#525</text>
-      <text x="616" y="248">#532</text>
-      <text x="785" y="248">#539</text>
+      <text x="560" y="248">#532</text>
+      <text x="672" y="248">#539</text>
+      <text x="785" y="248">#558</text>
     </g>
   </g>
   <rect x="1" y="1" width="918" height="286" rx="17" stroke="#353942" stroke-width="2" fill="none"/>

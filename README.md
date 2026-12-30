@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**[Microsoft MSRC Special Mention (2027)](https://msrc.microsoft.com/special-mention)** · **[OWASP WSTG Author](https://wstg.owasp.org/latest/01-About/)** · [33 merged pull requests across 12 featured projects](#upstream-contributions--recognition)
+**[Microsoft MSRC Special Mention (2027)](https://msrc.microsoft.com/special-mention)** · **[OWASP WSTG Author](https://wstg.owasp.org/latest/01-About/)** · [35 merged pull requests across 12 featured projects](#upstream-contributions--recognition)
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1200&color=EF4444&center=true&vCenter=true&width=900&lines=Detection+Engineering+%26+Applied+AI+Security;OWASP+%C2%B7+Elastic+%C2%B7+LOLBAS+%C2%B7+Nuclei+%C2%B7+libzip+%C2%B7+Kraken+%C2%B7+Kev+%C2%B7+Sentinel+%C2%B7+Atomic;Penetration+Tester+%40+Henkel+%C2%B7+M.Sc.+AI+(UB)" alt="Detection Engineering &amp; Applied AI Security · Penetration Tester at Henkel · M.Sc. AI (UB)"/>
@@ -32,7 +32,7 @@ dev101x@kali:~$ cat focus.txt
 
 - 🛡️ **Detection Engineering & Threat Emulation:** Full *Offense → Emulation → Detection* lifecycle across Windows LOLBins and RMM tooling (**LOLBAS**, **LOLRMM**, **Red Canary Atomic Red Team**, **SigmaHQ**, **Elastic Security**, **Microsoft Sentinel**) and endpoint kernel-handle correlation (**[`BDB-Guardian`](https://github.com/DevCop95/BDB-Guardian)**, cited by **[CUHK ITSC](https://www.itsc.cuhk.edu.hk/en/all-it/information-security/information-security-alerts/microsoft-denial-of-service-vulnerability-bigdiskbuster-cve-unknown/)**).
 - 🤖 **Applied AI Security:** I fixed duplicate attachments in [NVIDIA garak #2357](https://github.com/NVIDIA/garak/pull/2357) and added request limits, asynchronous tokenization and a cleaner shutdown to kev ([#312](https://github.com/jaredpalmer/kev/pull/312), [#316](https://github.com/jaredpalmer/kev/pull/316), [#321](https://github.com/jaredpalmer/kev/pull/321)). I released [RenegadeSec-4B](https://github.com/renegadecrew/RenegadeSec-4B), a fine-tuned model for detection engineering. I also build [security review skills for coding agents](https://github.com/DevCop95/cyhber-deploy) and [evaluate LLM guardrails](https://github.com/DevCop95/promt).
-- 🎯 **Offensive Security, Systems & Automation:** Listed author of the **[OWASP Web Security Testing Guide](https://wstg.owasp.org/latest/01-About/)** (`#1900`, `#1901`), core Go matcher & auth-provider fixes merged upstream in **ProjectDiscovery Nuclei** (`#8378`, `#8379`, `#8880`), C integer-overflow/seek hardening merged in **`nih-at/libzip`** (`#678`), x64 AVX-512/Intel SDE fuzzing & AT&T printer fixes merged in **`AeneasVerif/kraken`** (`#372`, `#373`), authorized corporate penetration testing, **HackerOne** private programs, and scope-enforced recon/post-exploitation auditing (**[`bugbounty-lab101`](https://github.com/DevCop95/bugbounty-lab101)**, **[`pullgoscript`](https://github.com/DevCop95/pullgoscript)**, **[`shodan_reconsx`](https://github.com/DevCop95/shodan_reconsx)**).
+- 🎯 **Offensive Security, Systems & Automation:** Listed author of the **[OWASP Web Security Testing Guide](https://wstg.owasp.org/latest/01-About/)** (`#1900`, `#1901`, `#1907`, [`#1911`](https://wstg.owasp.org/latest/16-API_Testing/13-JSON-RPC_and_MCP/)), core Go matcher & auth-provider fixes merged upstream in **ProjectDiscovery Nuclei** (`#8378`, `#8379`, `#8880`), C integer-overflow/seek hardening merged in **`nih-at/libzip`** (`#678`), x64 AVX-512/Intel SDE fuzzing & AT&T printer fixes merged in **`AeneasVerif/kraken`** (`#372`, `#373`), authorized corporate penetration testing, **HackerOne** private programs, and scope-enforced recon/post-exploitation auditing (**[`bugbounty-lab101`](https://github.com/DevCop95/bugbounty-lab101)**, **[`pullgoscript`](https://github.com/DevCop95/pullgoscript)**, **[`shodan_reconsx`](https://github.com/DevCop95/shodan_reconsx)**).
 - 🤝 Open to **Detection Engineering**, **Threat Research**, and **Applied AI Security** collaborations — 📫 [yared.henriquezb@gmail.com](mailto:yared.henriquezb@gmail.com).
 
 > ⚠️ **Authorized use only.** Every offensive/security tool linked below is built for use in scoped engagements, CTFs, bug bounty programs and environments the operator owns or is authorized to test. None of it is intended for use against systems without explicit permission.
@@ -50,8 +50,8 @@ dev101x@kali:~$ cat focus.txt
 
 <div align="center">
 
-[![OWASP WSTG Author](https://img.shields.io/badge/OWASP_WSTG-Author_%C2%B7_3_PRs_Merged-b9271b?style=flat-square&labelColor=17171b&logo=owasp&logoColor=white)](https://wstg.owasp.org/latest/01-About/)
-[![LOLBAS Contributor](https://img.shields.io/badge/LOLBAS-3_PRs_Merged-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/LOLBAS-Project/LOLBAS/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged)
+[![OWASP WSTG Author](https://img.shields.io/badge/OWASP_WSTG-Author_%C2%B7_4_PRs_Merged-b9271b?style=flat-square&labelColor=17171b&logo=owasp&logoColor=white)](https://wstg.owasp.org/latest/01-About/)
+[![LOLBAS Contributor](https://img.shields.io/badge/LOLBAS-4_PRs_Merged-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/LOLBAS-Project/LOLBAS/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged)
 [![ProjectDiscovery Nuclei Contributor](https://img.shields.io/badge/ProjectDiscovery_Nuclei-3_PRs_Merged-b9271b?style=flat-square&labelColor=17171b&logo=go&logoColor=white)](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged)
 [![Elastic Security Contributor](https://img.shields.io/badge/Elastic_Security-PR_%236946_Merged-b9271b?style=flat-square&labelColor=17171b&logo=elastic&logoColor=white)](https://github.com/elastic/detection-rules/pull/6946)
 [![libzip Contributor](https://img.shields.io/badge/libzip-PR_%23678_Merged-b9271b?style=flat-square&labelColor=17171b&logo=c&logoColor=white)](https://github.com/nih-at/libzip/pull/678)
@@ -69,21 +69,21 @@ dev101x@kali:~$ cat focus.txt
 
 ### [**OWASP · Web Security Testing Guide**](https://github.com/OWASP/wstg)
 
-Listed as an [author](https://wstg.owasp.org/latest/01-About/) of the guide. I expanded the SSRF filter-bypass section with IPv6, URL parser differentials, redirects and DNS rebinding ([#1900](https://github.com/OWASP/wstg/pull/1900)), and documented how soft 404s, SPA fallbacks and HTTP 200 bot challenges cause false positives in account enumeration ([#1901](https://github.com/OWASP/wstg/pull/1901)).
+Listed as an [author](https://wstg.owasp.org/latest/01-About/) of the guide. I authored the [`WSTG-APIT-13`](https://wstg.owasp.org/latest/16-API_Testing/13-JSON-RPC_and_MCP/) test case for JSON-RPC 2.0 and HTTP-based MCP endpoints ([#1911](https://github.com/OWASP/wstg/pull/1911)), expanded the SSRF filter-bypass section with IPv6, URL parser differentials, redirects and DNS rebinding ([#1900](https://github.com/OWASP/wstg/pull/1900)), and documented how soft 404s, SPA fallbacks and HTTP 200 bot challenges cause false positives in account enumeration ([#1901](https://github.com/OWASP/wstg/pull/1901)).
 
-[![3 PRs Merged](https://img.shields.io/badge/3_PRs-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=owasp&logoColor=white)](https://github.com/OWASP/wstg/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged) · WSTG-INJT-23 · WSTG-IDNT-04
+[![4 PRs Merged](https://img.shields.io/badge/4_PRs-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=owasp&logoColor=white)](https://github.com/OWASP/wstg/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged) · WSTG-APIT-13 · WSTG-INJT-23 · WSTG-IDNT-04
 
 ### [**LOLBAS Project · LOLBAS**](https://github.com/LOLBAS-Project/LOLBAS)
 
 <div align="center">
   <a href="https://github.com/LOLBAS-Project/LOLBAS/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged">
-    <img src="./assets/stats/lolbas-contributions.svg" alt="DevCop95 · LOLBAS Project — 3 merged pull requests (#525, #532, #539)" width="640" />
+    <img src="./assets/stats/lolbas-contributions.svg" alt="DevCop95 · LOLBAS Project — 4 merged pull requests (#525, #532, #539, #558)" width="640" />
   </a>
 </div>
 
-`Fsutil.exe` (`file createnew` Defender disk exhaustion) & `Ssh.exe` (`KnownHostsCommand` pre-auth / `PermitLocalCommand` post-auth execution)
+`Fsutil.exe` (`file createnew` Defender disk exhaustion), `Ssh.exe` (`KnownHostsCommand` pre-auth / `PermitLocalCommand` post-auth), `Scp.exe` (`KnownHostsCommand` pre-auth) & `Sftp.exe` (`KnownHostsCommand` pre-auth / `-S` direct spawn)
 
-[![3 PRs Merged](https://img.shields.io/badge/3_PRs-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/LOLBAS-Project/LOLBAS/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged) · [T1685](https://attack.mitre.org/techniques/T1685/) · [T1202](https://attack.mitre.org/techniques/T1202/)
+[![4 PRs Merged](https://img.shields.io/badge/4_PRs-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/LOLBAS-Project/LOLBAS/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged) · [T1685](https://attack.mitre.org/techniques/T1685/) · [T1202](https://attack.mitre.org/techniques/T1202/)
 
 ### [**Microsoft · Azure-Sentinel**](https://github.com/Azure/Azure-Sentinel)
 
@@ -145,7 +145,7 @@ OSINT false-positive elimination (`Freelance.habr`, `Rlocman`, `Starsonice`/`Ter
 
 [![12 PRs Merged](https://img.shields.io/badge/12_PRs-MERGED-b9271b?style=flat-square&labelColor=17171b&logo=github&logoColor=white)](https://github.com/soxoj/maigret/pulls?q=is%3Apr+author%3ADevCop95+is%3Amerged) · OSINT · Signal Integrity
 
-**Active Upstream Review Pipeline:** [`OWASP/wstg #1908`](https://github.com/OWASP/wstg/pull/1908) & [`#1911`](https://github.com/OWASP/wstg/pull/1911) (API rate limiting, JSON-RPC/MCP test case) · [`LOLBAS #558`](https://github.com/LOLBAS-Project/LOLBAS/pull/558) (`scp.exe`/`sftp.exe`) · [`AeneasVerif/kraken #437`](https://github.com/AeneasVerif/kraken/pull/437) · [`projectdiscovery/nuclei-templates #18421`](https://github.com/projectdiscovery/nuclei-templates/pull/18421) · [`AOMediaCodec/libavif #3518`](https://github.com/AOMediaCodec/libavif/pull/3518) & [`#3520`](https://github.com/AOMediaCodec/libavif/pull/3520) (C memory safety, ASan/UBSan) · [`SigmaHQ/sigma #6310`](https://github.com/SigmaHQ/sigma/pull/6310) & [`#6323`](https://github.com/SigmaHQ/sigma/pull/6323) (`APPROVED`, awaiting 2nd review) + [`#6585`](https://github.com/SigmaHQ/sigma/pull/6585) · [`redcanaryco/atomic-red-team #3504`](https://github.com/redcanaryco/atomic-red-team/pull/3504) (`T1202`, `validate-atomics` 3/3) · [`brave/brave-core #42214`](https://github.com/brave/brave-core/pull/42214).
+**Active Upstream Review Pipeline:** [`OWASP/wstg #1908`](https://github.com/OWASP/wstg/pull/1908) (API rate limiting, `APPROVED` ×2 by Core Team) · [`AeneasVerif/kraken #437`](https://github.com/AeneasVerif/kraken/pull/437) · [`projectdiscovery/nuclei-templates #18421`](https://github.com/projectdiscovery/nuclei-templates/pull/18421) · [`AOMediaCodec/libavif #3518`](https://github.com/AOMediaCodec/libavif/pull/3518) & [`#3520`](https://github.com/AOMediaCodec/libavif/pull/3520) (C memory safety, ASan/UBSan) · [`SigmaHQ/sigma #6310`](https://github.com/SigmaHQ/sigma/pull/6310) & [`#6323`](https://github.com/SigmaHQ/sigma/pull/6323) (`APPROVED`, awaiting 2nd review) + [`#6585`](https://github.com/SigmaHQ/sigma/pull/6585) · [`redcanaryco/atomic-red-team #3504`](https://github.com/redcanaryco/atomic-red-team/pull/3504) (`T1202`, `validate-atomics` 3/3) · [`brave/brave-core #42214`](https://github.com/brave/brave-core/pull/42214).
 
 <img src="./assets/img/toji/curse.svg" width="100%" alt="02 — Inventory Curse" />
 
